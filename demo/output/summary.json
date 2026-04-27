@@ -1,0 +1,14 @@
+{
+  "input_size": {
+    "width": 1189,
+    "height": 661
+  },
+  "n_regions": 69,
+  "n_svg_pieces": 69,
+  "n_png_pieces": 69,
+  "method": "box_segmentation",
+  "params": {
+    "min_area": 50,
+    "slice_scale": 2
+  }
+}
